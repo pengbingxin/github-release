@@ -27,3 +27,7 @@
 5. 仅把该目录的 `.exe` 和 `update-manifest.json` 上传到公开 GitHub Release。
 
 > 当前目录只是本地发布整理区；没有执行上传，也没有复制任何现有安装包。
+
+## 下载地址
+
+ https://github.com/pengbingxin/github-release/releases
